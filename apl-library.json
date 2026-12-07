@@ -1,0 +1,20 @@
+{
+  "name": "pymaven_patch",
+  "package": "pymaven-patch",
+  "version": "1.0.0",
+  "title": "مكتبة pymaven_patch — مكتبة pymaven للغة APL للغة APL",
+  "description": "مكتبة pymaven للغة APL. كلمات عربية للغة APL تلف حزمة pymaven.",
+  "entry": "pymaven_patch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymaven-patch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymaven_patch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymaven_patch"
+}
